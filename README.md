@@ -5,7 +5,7 @@ A modern distributed e-commerce backend built using .NET 8, Aspire, and microser
 Overview  
 
 This project demonstrates a real-world backend architecture focusing on scalability, separation of concerns, and cloud-native design.
-
+ 
 It is not a simple CRUD application. It showcases 
  
 Microservices with independent data stores  
