@@ -10,7 +10,7 @@ It is not a simple CRUD application. It showcases
  
 Microservices with independent data stores  
 Distributed system orchestration 
-Containerized infrastructure
+Containerized infrastructure 
 AI-driven search capabilities
 Architecture
 
