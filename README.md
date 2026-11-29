@@ -11,7 +11,7 @@ It is not a simple CRUD application. It showcases
 Microservices with independent data stores  
 Distributed system orchestration 
 Containerized infrastructure 
-AI-driven search capabilities
+AI-driven search capabilities 
 Architecture
 
 The system is composed of multiple independent services:
